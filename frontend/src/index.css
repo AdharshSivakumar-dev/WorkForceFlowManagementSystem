@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-brand-500: #818cf8;
+  --color-accent-500: #2dd4bf;
+  --font-outfit: "Outfit", sans-serif;
+  --shadow-premium: 0 30px 60px -12px rgba(129, 140, 248, 0.2);
+  --shadow-brand: 0 20px 30px -5px rgba(129, 140, 248, 0.3);
+}
+
+@layer base {
+  body {
+    @apply font-outfit antialiased transition-colors duration-300;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+  }
+}
+
+:root {
+  /* PREMIUM ELEGANT LIGHT THEME */
+  --bg-primary: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%); /* Clean, sophisticated off-white to cool grey */
+  --text-primary: #0f172a; /* Deep Slate 900 for perfect contrast */
+  --text-secondary: #475569; /* Slate 600 */
+  
+  --card-bg: rgba(255, 255, 255, 0.85);
+  --card-border: rgba(15, 23, 42, 0.06); /* Very subtle dark border for definition */
+  
+  /* Elegant, subtle Mesh Glows */
+  --mesh-1: rgba(99, 102, 241, 0.15); /* Soft Indigo */
+  --mesh-2: rgba(236, 72, 153, 0.12); /* Soft Pink */
+  --mesh-3: rgba(20, 184, 166, 0.12); /* Soft Teal */
+  --mesh-4: rgba(139, 92, 246, 0.12); /* Soft Violet */
+}
+
+.dark {
+  /* DARK THEME */
+  --bg-primary: #030712;
+  --text-primary: #f8fafc;
+  --text-secondary: #818cf8;
+  
+  --card-bg: rgba(17, 24, 39, 0.85);
+  --card-border: rgba(255, 255, 255, 0.05);
+  
+  --mesh-1: rgba(129, 140, 248, 0.2);
+  --mesh-2: rgba(167, 139, 250, 0.2);
+  --mesh-3: rgba(45, 212, 191, 0.15);
+  --mesh-4: rgba(244, 114, 182, 0.1);
+}
+
+.mesh-gradient {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: var(--bg-primary);
+  background-image: 
+    radial-gradient(at 0% 0%, var(--mesh-1) 0, transparent 50%),
+    radial-gradient(at 100% 0%, var(--mesh-2) 0, transparent 50%),
+    radial-gradient(at 50% 50%, var(--mesh-3) 0, transparent 70%),
+    radial-gradient(at 100% 100%, var(--mesh-4) 0, transparent 50%),
+    radial-gradient(at 0% 100%, var(--mesh-1) 0, transparent 50%);
+  /* Removed heavy filter blur for performance */
+}
+
+@layer components {
+  .glass-card {
+    background: var(--card-bg);
+    @apply backdrop-blur-xl border border-slate-200/60 dark:border-white/10 shadow-lg shadow-slate-200/50 dark:shadow-none transition-all duration-300 rounded-2xl overflow-hidden;
+  }
+
+  .glass-panel {
+    background: var(--card-bg);
+    @apply backdrop-blur-2xl border border-slate-200/80 dark:border-white/20 shadow-xl shadow-slate-200/60 dark:shadow-none rounded-2xl overflow-hidden transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply relative overflow-hidden bg-brand-500 text-white font-semibold px-6 py-2.5 rounded-xl shadow-brand hover:shadow-indigo-500/60 hover:-translate-y-1 transition-all duration-300 active:scale-95 disabled:opacity-50 text-sm;
+  }
+
+  .glass-input {
+    @apply w-full px-4 py-2.5 rounded-xl border border-slate-300/80 dark:border-white/10 bg-white/90 dark:bg-black/40 backdrop-blur-xl outline-none focus:ring-2 focus:ring-brand-500/50 focus:border-brand-500 transition-all duration-300 text-slate-900 dark:text-white placeholder-slate-500 dark:placeholder-slate-400 font-medium text-sm;
+  }
+
+  /* Date Picker Indicator Styling */
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    @apply dark:invert opacity-60 hover:opacity-100 cursor-pointer transition-all duration-300;
+  }
+}
+
+/* Animations */
+@keyframes mesh-float {
+  0% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.1); }
+  100% { opacity: 0.3; transform: scale(1); }
+}
+
+.animate-float {
+  animation: mesh-float 10s ease-in-out infinite;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f4f7fa; margin: 0; padding: 0; }
+        .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+        .header { background: linear-gradient(135deg, #3B82F6, #14B8A6); padding: 40px 30px; text-align: center; }
+        .header h1 { color: #ffffff; margin: 0; font-size: 28px; font-weight: 700; }
+        .header p { color: rgba(255,255,255,0.9); margin: 8px 0 0; font-size: 14px; }
+        .body { padding: 40px 30px; }
+        .body h2 { color: #1e293b; font-size: 22px; margin: 0 0 16px; }
+        .body p { color: #475569; font-size: 15px; line-height: 1.7; margin: 0 0 16px; }
+        .btn { display: inline-block; background: linear-gradient(135deg, #3B82F6, #14B8A6); color: #ffffff; text-decoration: none; padding: 14px 32px; border-radius: 8px; font-weight: 600; font-size: 15px; margin: 16px 0; }
+        .footer { background: #f8fafc; padding: 24px 30px; text-align: center; border-top: 1px solid #e2e8f0; }
+        .footer p { color: #94a3b8; font-size: 12px; margin: 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Welcome to {{ app_name }}!</h1>
+            <p>Your workforce management journey begins here</p>
+        </div>
+        <div class="body">
+            <h2>Hello {{ user_name }},</h2>
+            <p>Your account has been successfully created. You now have access to the {{ app_name }} platform where you can manage your work, track attendance, communicate with your team, and much more.</p>
+            <p>Click the button below to log in and get started:</p>
+            <a href="{{ login_url }}" class="btn">Log In to Your Account</a>
+            <p>If you have any questions, feel free to reach out to your HR department or system administrator.</p>
+        </div>
+        <div class="footer">
+            <p>&copy; 2024 {{ app_name }}. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f4f7fa; margin: 0; padding: 0; }
+        .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+        .header { background: linear-gradient(135deg, #3B82F6, #8b5cf6); padding: 40px 30px; text-align: center; }
+        .header h1 { color: #ffffff; margin: 0; font-size: 28px; font-weight: 700; }
+        .body { padding: 40px 30px; }
+        .body h2 { color: #1e293b; font-size: 22px; margin: 0 0 16px; }
+        .body p { color: #475569; font-size: 15px; line-height: 1.7; margin: 0 0 16px; }
+        .info-box { background: #f1f5f9; border-left: 4px solid #3B82F6; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+        .info-box p { margin: 4px 0; font-size: 14px; color: #334155; }
+        .footer { background: #f8fafc; padding: 24px 30px; text-align: center; border-top: 1px solid #e2e8f0; }
+        .footer p { color: #94a3b8; font-size: 12px; margin: 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Profile Update Notification</h1>
+        </div>
+        <div class="body">
+            <h2>Hello {{ user_name }},</h2>
+            <p>Your employee profile has been updated with the following changes:</p>
+            <div class="info-box">
+                <p>{{ update_details }}</p>
+            </div>
+            <p>If you did not authorize this change, please contact your HR department immediately.</p>
+        </div>
+        <div class="footer">
+            <p>&copy; 2024 {{ app_name }}. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
