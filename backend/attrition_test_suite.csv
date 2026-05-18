@@ -1,0 +1,11 @@
+EmployeeName,Age,BusinessTravel,DailyRate,Department,DistanceFromHome,Education,EducationField,EmployeeCount,EmployeeNumber,EnvironmentSatisfaction,Gender,HourlyRate,JobInvolvement,JobLevel,JobRole,JobSatisfaction,MaritalStatus,MonthlyIncome,MonthlyRate,NumCompaniesWorked,Over18,OverTime,PercentSalaryHike,PerformanceRating,RelationshipSatisfaction,StandardHours,StockOptionLevel,TotalWorkingYears,TrainingTimesLastYear,WorkLifeBalance,YearsAtCompany,YearsInCurrentRole,YearsSinceLastPromotion,YearsWithCurrManager,Attrition
+Natasha Romanoff,34,Travel_Rarely,628,Marketing,8,3,Medical,1,EMP-101,1,Female,82,2,2,Sales Executive,1,Single,4300,10200,5,Y,Yes,12,3,2,80,0,6,2,1,2,2,2,2,Yes
+Bruce Banner,42,Travel_Frequently,1400,Research & Development,24,4,Life Sciences,1,EMP-102,4,Male,98,3,4,Manager,4,Married,18000,22000,1,Y,No,15,3,4,80,1,20,3,3,15,8,4,8,No
+Clint Barton,38,Travel_Rarely,800,Operations,2,2,Technical Degree,1,EMP-103,3,Male,66,3,2,Healthcare Representative,3,Divorced,6200,15000,0,Y,No,14,3,3,80,1,10,2,3,8,7,0,7,No
+Wanda Maximoff,28,Travel_Frequently,500,Engineering,15,2,Life Sciences,1,EMP-104,1,Female,45,1,1,Laboratory Technician,1,Single,2900,8000,6,Y,Yes,11,3,2,80,0,3,1,1,1,1,1,1,Yes
+Vision AI,30,Travel_Rarely,1200,Engineering,1,4,Other,1,EMP-105,4,Male,99,4,3,Lead Architect,4,Married,12500,24000,0,Y,No,22,4,4,80,0,8,4,4,8,5,1,5,No
+Carol Danvers,32,Travel_Rarely,1500,Operations,28,3,Medical,1,EMP-106,4,Female,90,3,3,Fleet Manager,4,Single,11000,18000,2,Y,No,18,3,3,80,0,10,3,3,5,4,0,3,No
+Sam Wilson,35,Travel_Frequently,750,Human Resources,6,2,Human Resources,1,EMP-107,2,Male,55,2,2,HR Specialist,2,Married,5500,12000,1,Y,Yes,13,3,2,80,1,6,2,2,4,2,2,2,Yes
+Bucky Barnes,40,Travel_Rarely,900,Operations,18,3,Life Sciences,1,EMP-108,2,Male,70,3,2,Security Specialist,3,Single,6800,14000,4,Y,Yes,12,3,3,80,0,12,3,2,6,4,1,4,No
+Loki Laufeyson,29,Travel_Frequently,1100,Sales,10,1,Marketing,1,EMP-109,1,Male,85,2,1,Sales Representative,1,Single,3100,9000,7,Y,Yes,16,3,1,80,0,4,2,1,2,2,2,1,Yes
+Thor Odinson,36,Travel_Rarely,1300,Operations,5,3,Other,1,EMP-110,3,Male,75,3,3,Operations Manager,3,Married,9500,19000,1,Y,No,14,3,3,80,2,14,2,3,10,7,2,7,No

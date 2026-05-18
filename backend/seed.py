@@ -10,6 +10,7 @@ from app.models.attendance import Attendance
 from app.models.leave_request import LeaveRequest
 from app.models.activity import Activity
 from app.models.chat import ChatConversation, ChatMessage
+from app.models.attrition import AttritionDataset, AttritionPrediction, AttritionAlert
 
 def seed_data():
     db = SessionLocal()

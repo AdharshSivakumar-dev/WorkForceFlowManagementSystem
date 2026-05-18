@@ -14,14 +14,15 @@ WorkforceFlow is a dual-phase application designed to streamline human resource 
 - **Leave Management System:** Full approval workflow for leave requests with automated email notifications.
 - **Internal Messaging:** Secure, real-time departmental chat functionality.
 
-### Phase 2: Advanced Attrition Intelligence
+### Phase 2 & 3: Advanced Attrition Intelligence & AI Monitoring System
 - **AI Prediction Engine:** Proprietary machine learning implementation for analyzing workforce data and predicting attrition probability.
 - **Attrition Risk Scoring:** Categorization of employees into High, Medium, and Low risk tiers based on historical patterns.
-- **Automated Alerting:** Proactive notification system for HR when high-risk attrition patterns are detected.
-- **Intervention Management:** End-to-end tracking of employee retention strategies and follow-up activities.
-- **Dataset Processing:** Integrated system for uploading, validating, and processing historical workforce datasets (CSV).
-- **Executive Reporting:** Professional analytics and CSV data exports for strategic workforce planning.
-- **Real-Time Activity Feed:** WebSocket-driven live monitoring of system-wide administrative and employee events.
+- **Smart Notification & Alert Engine:** Intelligent unread notification lists with database-backed escalation toggles (Email, Slack, SMS).
+- **Automated Alerts Escalation:** Manual and automated rules-based alerts escalation paths to senior leadership with dynamic visual badges.
+- **HR Decision Support & Recommendations:** Statistical retention success forecasting, strategic executive summaries, and action-ready playbooks.
+- **Advanced CSV Report Compiler:** Real-time generation, compilation, and download of structured, custom-filtered workforce data.
+- **Predictive stability indices:** Departmental growth/decline predictors with interactive forecasting comparison charts.
+- **Real-Time Activity Logs:** WebSocket-driven live monitoring of system-wide administrative and employee events.
 
 ## Technology Stack
 

@@ -34,6 +34,7 @@ frontend/pnpm-debug.log*
 # --- Project Specific ---
 uploads/
 backend/uploads/
+Screenshots/
 .DS_Store
 .vscode/
 !.vscode/extensions.json
@@ -44,3 +45,6 @@ backend/uploads/
 # --- System ---
 Thumbs.db
 desktop.ini
+
+# --- AI Assistant / Temp ---
+.gemini/

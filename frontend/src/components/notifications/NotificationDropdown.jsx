@@ -41,7 +41,7 @@ const NotificationDropdown = () => {
 
   const markAllAsRead = async () => {
     try {
-      await api.post('/api/notifications/read-all');
+      await api.put('/api/notifications/read-all');
       setNotifications(notifications.map(n => ({ ...n, is_read: true })));
       setUnreadCount(0);
     } catch (error) {

@@ -69,6 +69,7 @@ class AttritionAlert(Base):
     employee_name = Column(String, nullable=True)
     risk_level = Column(String, nullable=False)
     is_read = Column(Boolean, default=False)
+    is_escalated = Column(Boolean, default=False, nullable=False)
     created_at = Column(DateTime(timezone=True), default=lambda: datetime.now(timezone.utc), nullable=False)
 
     prediction = relationship("AttritionPrediction", back_populates="alerts")
